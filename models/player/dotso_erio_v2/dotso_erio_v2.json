@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1360,
+							"texid": 0
+						}
+					],
 					"name": "hair",
 					"polys": 1360,
 					"verts": 497
@@ -30,6 +36,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 194,
+							"texid": 1
+						}
+					],
 					"name": "face",
 					"polys": 194,
 					"verts": 120
@@ -40,6 +52,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2763,
+							"texid": 2
+						}
+					],
 					"name": "bb",
 					"polys": 2763,
 					"verts": 1128
@@ -50,6 +68,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1014,
+							"texid": 2
+						}
+					],
 					"name": "leg",
 					"polys": 1014,
 					"verts": 478
@@ -60,6 +84,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 620,
+							"texid": 2
+						}
+					],
 					"name": "down",
 					"polys": 620,
 					"verts": 226

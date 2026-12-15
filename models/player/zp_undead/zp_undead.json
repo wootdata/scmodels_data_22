@@ -20,6 +20,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 286,
+							"texid": 0
+						}, 
+						{
+							"polys": 447,
+							"texid": 1
+						}, 
+						{
+							"polys": 637,
+							"texid": 2
+						}, 
+						{
+							"polys": 190,
+							"texid": 3
+						}
+					],
 					"name": "unm_barney_ref",
 					"polys": 1560,
 					"verts": 834

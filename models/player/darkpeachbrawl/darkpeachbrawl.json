@@ -20,6 +20,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1102,
+							"texid": 0
+						}, 
+						{
+							"polys": 560,
+							"texid": 1
+						}, 
+						{
+							"polys": 72,
+							"texid": 2
+						}
+					],
 					"name": "DarkPeachBrawl1",
 					"polys": 1734,
 					"verts": 1056
@@ -30,6 +44,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1612,
+							"texid": 0
+						}
+					],
 					"name": "DarkPeachBrawl2",
 					"polys": 1612,
 					"verts": 841
@@ -40,6 +60,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2774,
+							"texid": 3
+						}, 
+						{
+							"polys": 204,
+							"texid": 4
+						}, 
+						{
+							"polys": 80,
+							"texid": 0
+						}
+					],
 					"name": "DarkPeachBrawl3",
 					"polys": 3058,
 					"verts": 1584

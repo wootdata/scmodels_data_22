@@ -20,6 +20,68 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 176,
+							"texid": 0
+						}, 
+						{
+							"polys": 14,
+							"texid": 1
+						}, 
+						{
+							"polys": 38,
+							"texid": 2
+						}, 
+						{
+							"polys": 22,
+							"texid": 3
+						}, 
+						{
+							"polys": 27,
+							"texid": 4
+						}, 
+						{
+							"polys": 9,
+							"texid": 5
+						}, 
+						{
+							"polys": 62,
+							"texid": 6
+						}, 
+						{
+							"polys": 21,
+							"texid": 7
+						}, 
+						{
+							"polys": 38,
+							"texid": 8
+						}, 
+						{
+							"polys": 6,
+							"texid": 9
+						}, 
+						{
+							"polys": 42,
+							"texid": 10
+						}, 
+						{
+							"polys": 83,
+							"texid": 11
+						}, 
+						{
+							"polys": 31,
+							"texid": 12
+						}, 
+						{
+							"polys": 28,
+							"texid": 13
+						}, 
+						{
+							"polys": 204,
+							"texid": 14
+						}
+					],
 					"name": "../dmatch/lowcount/gtpr/gtpr",
 					"polys": 801,
 					"verts": 405

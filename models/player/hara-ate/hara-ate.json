@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 360,
+							"texid": 0
+						}, 
+						{
+							"polys": 246,
+							"texid": 1
+						}, 
+						{
+							"polys": 252,
+							"texid": 2
+						}, 
+						{
+							"polys": 458,
+							"texid": 3
+						}, 
+						{
+							"polys": 951,
+							"texid": 4
+						}
+					],
 					"name": "newseal",
 					"polys": 2267,
 					"verts": 1143

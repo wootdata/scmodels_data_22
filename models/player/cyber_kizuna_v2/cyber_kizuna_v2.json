@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 28,
+							"texid": 0
+						}, 
+						{
+							"polys": 661,
+							"texid": 1
+						}
+					],
 					"name": "head",
 					"polys": 689,
 					"verts": 482
@@ -35,6 +45,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1632,
+							"texid": 2
+						}, 
+						{
+							"polys": 567,
+							"texid": 3
+						}
+					],
 					"name": "body",
 					"polys": 2199,
 					"verts": 1284
@@ -45,6 +65,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 739,
+							"texid": 2
+						}
+					],
 					"name": "Lleg",
 					"polys": 739,
 					"verts": 317
@@ -55,6 +81,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 561,
+							"texid": 2
+						}
+					],
 					"name": "Rleg",
 					"polys": 561,
 					"verts": 320
@@ -65,6 +97,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 582,
+							"texid": 2
+						}
+					],
 					"name": "boots",
 					"polys": 582,
 					"verts": 306
@@ -75,6 +113,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2002,
+							"texid": 2
+						}
+					],
 					"name": "Larm",
 					"polys": 2002,
 					"verts": 1004
@@ -85,6 +129,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2006,
+							"texid": 2
+						}
+					],
 					"name": "Rarm",
 					"polys": 2006,
 					"verts": 1006
@@ -95,6 +145,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1032,
+							"texid": 2
+						}
+					],
 					"name": "hat",
 					"polys": 1032,
 					"verts": 572
@@ -105,6 +161,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 426,
+							"texid": 4
+						}, 
+						{
+							"polys": 563,
+							"texid": 5
+						}
+					],
 					"name": "hair",
 					"polys": 989,
 					"verts": 653
@@ -115,6 +181,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1448,
+							"texid": 2
+						}
+					],
 					"name": "tekskirt",
 					"polys": 1448,
 					"verts": 357

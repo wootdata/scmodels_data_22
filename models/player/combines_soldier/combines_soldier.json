@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 176,
+							"texid": 0
+						}, 
+						{
+							"polys": 508,
+							"texid": 1
+						}, 
+						{
+							"polys": 404,
+							"texid": 2
+						}, 
+						{
+							"polys": 56,
+							"texid": 3
+						}
+					],
 					"name": "CPrison_Legs",
 					"polys": 1144,
 					"verts": 581
@@ -35,6 +53,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 427,
+							"texid": 0
+						}, 
+						{
+							"polys": 540,
+							"texid": 4
+						}, 
+						{
+							"polys": 38,
+							"texid": 5
+						}, 
+						{
+							"polys": 10,
+							"texid": 1
+						}, 
+						{
+							"polys": 52,
+							"texid": 6
+						}, 
+						{
+							"polys": 971,
+							"texid": 2
+						}, 
+						{
+							"polys": 278,
+							"texid": 3
+						}
+					],
 					"name": "CPrison_Torso",
 					"polys": 2316,
 					"verts": 1172
@@ -45,6 +93,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 222,
+							"texid": 0
+						}, 
+						{
+							"polys": 225,
+							"texid": 4
+						}, 
+						{
+							"polys": 1040,
+							"texid": 5
+						}, 
+						{
+							"polys": 34,
+							"texid": 1
+						}, 
+						{
+							"polys": 215,
+							"texid": 2
+						}, 
+						{
+							"polys": 67,
+							"texid": 3
+						}
+					],
 					"name": "CPrison_Head",
 					"polys": 1803,
 					"verts": 903

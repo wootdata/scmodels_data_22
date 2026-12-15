@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1114,
+							"texid": 0
+						}
+					],
 					"name": "SC2_Artanis_body2",
 					"polys": 1114,
 					"verts": 672
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1508,
+							"texid": 0
+						}
+					],
 					"name": "SC2_Artanis_arm",
 					"polys": 1508,
 					"verts": 831
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1948,
+							"texid": 0
+						}
+					],
 					"name": "SC2_Artanis_body1",
 					"polys": 1948,
 					"verts": 1006
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 108,
+							"texid": 1
+						}
+					],
 					"name": "SC2_Artanis_light",
 					"polys": 108,
 					"verts": 133

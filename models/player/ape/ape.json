@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2946,
+							"texid": 0
+						}
+					],
 					"name": "ape",
 					"polys": 2946,
 					"verts": 1102

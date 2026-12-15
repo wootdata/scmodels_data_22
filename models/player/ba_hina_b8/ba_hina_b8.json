@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 680,
+							"texid": 0
+						}
+					],
 					"name": "BA_Hina_B_halo",
 					"polys": 680,
 					"verts": 346
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1405,
+							"texid": 1
+						}
+					],
 					"name": "BA_Hina_B_p1",
 					"polys": 1405,
 					"verts": 752
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1824,
+							"texid": 1
+						}
+					],
 					"name": "BA_Hina_B_p2",
 					"polys": 1824,
 					"verts": 960
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 899,
+							"texid": 1
+						}
+					],
 					"name": "BA_Hina_B_p3",
 					"polys": 899,
 					"verts": 499
@@ -65,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1409,
+							"texid": 1
+						}
+					],
 					"name": "BA_Hina_B_br1",
 					"polys": 1409,
 					"verts": 776
@@ -75,6 +105,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2641,
+							"texid": 1
+						}
+					],
 					"name": "BA_Hina_B_br2",
 					"polys": 2641,
 					"verts": 1390
@@ -85,6 +121,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1909,
+							"texid": 1
+						}
+					],
 					"name": "BA_Hina_B_br3",
 					"polys": 1909,
 					"verts": 1022
@@ -95,6 +137,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1269,
+							"texid": 1
+						}
+					],
 					"name": "BA_Hina_B_bl1",
 					"polys": 1269,
 					"verts": 705
@@ -105,6 +153,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2674,
+							"texid": 1
+						}
+					],
 					"name": "BA_Hina_B_bl2",
 					"polys": 2674,
 					"verts": 1407
@@ -115,6 +169,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1888,
+							"texid": 1
+						}
+					],
 					"name": "BA_Hina_B_bl3",
 					"polys": 1888,
 					"verts": 1010
@@ -125,6 +185,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2032,
+							"texid": 0
+						}
+					],
 					"name": "BA_Hina_B_horn1",
 					"polys": 2032,
 					"verts": 1071
@@ -135,6 +201,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2032,
+							"texid": 0
+						}
+					],
 					"name": "BA_Hina_B_horn2",
 					"polys": 2032,
 					"verts": 1071
@@ -145,6 +217,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2297,
+							"texid": 1
+						}
+					],
 					"name": "BA_Hina_B_hair1",
 					"polys": 2297,
 					"verts": 1269
@@ -155,6 +233,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2786,
+							"texid": 1
+						}
+					],
 					"name": "BA_Hina_B_hair1a",
 					"polys": 2786,
 					"verts": 1468
@@ -165,6 +249,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2329,
+							"texid": 1
+						}
+					],
 					"name": "BA_Hina_B_hair1b",
 					"polys": 2329,
 					"verts": 1267
@@ -175,6 +265,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3180,
+							"texid": 1
+						}
+					],
 					"name": "BA_Hina_B_hair2",
 					"polys": 3180,
 					"verts": 1666
@@ -185,6 +281,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2478,
+							"texid": 2
+						}, 
+						{
+							"polys": 20,
+							"texid": 3
+						}, 
+						{
+							"polys": 602,
+							"texid": 1
+						}, 
+						{
+							"polys": 50,
+							"texid": 4
+						}
+					],
 					"name": "BA_Hina_B_head",
 					"polys": 3150,
 					"verts": 1713
@@ -195,6 +309,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 162,
+							"texid": 5
+						}
+					],
 					"name": "BA_Hina_B_eye",
 					"polys": 162,
 					"verts": 98
@@ -205,6 +325,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1536,
+							"texid": 5
+						}
+					],
 					"name": "BA_Hina_B_eye1",
 					"polys": 1536,
 					"verts": 801
@@ -215,6 +341,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1536,
+							"texid": 5
+						}
+					],
 					"name": "BA_Hina_B_eye2",
 					"polys": 1536,
 					"verts": 801
@@ -225,6 +357,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2954,
+							"texid": 5
+						}
+					],
 					"name": "BA_Hina_B_eye3",
 					"polys": 2954,
 					"verts": 1653
@@ -235,6 +373,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2874,
+							"texid": 5
+						}
+					],
 					"name": "BA_Hina_B_eye4",
 					"polys": 2874,
 					"verts": 1598
@@ -245,6 +389,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1692,
+							"texid": 6
+						}
+					],
 					"name": "BA_Hina_B_glove",
 					"polys": 1692,
 					"verts": 958
@@ -255,6 +405,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 578,
+							"texid": 7
+						}, 
+						{
+							"polys": 18,
+							"texid": 3
+						}, 
+						{
+							"polys": 684,
+							"texid": 8
+						}, 
+						{
+							"polys": 476,
+							"texid": 9
+						}
+					],
 					"name": "top",
 					"polys": 1756,
 					"verts": 925
@@ -265,6 +433,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 528,
+							"texid": 10
+						}, 
+						{
+							"polys": 336,
+							"texid": 11
+						}
+					],
 					"name": "leg",
 					"polys": 864,
 					"verts": 481
@@ -275,6 +453,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1772,
+							"texid": 6
+						}
+					],
 					"name": "BA_Hina_B_foot",
 					"polys": 1772,
 					"verts": 998
@@ -285,6 +469,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 284,
+							"texid": 12
+						}, 
+						{
+							"polys": 376,
+							"texid": 6
+						}, 
+						{
+							"polys": 1280,
+							"texid": 13
+						}, 
+						{
+							"polys": 942,
+							"texid": 14
+						}
+					],
 					"name": "BA_Hina_B_cat",
 					"polys": 2882,
 					"verts": 1578
@@ -295,6 +497,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 4664,
+							"texid": 15
+						}
+					],
 					"name": "BA_Hina_B_wing",
 					"polys": 4664,
 					"verts": 1580

@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1002,
+							"texid": 0
+						}
+					],
 					"name": "brock",
 					"polys": 1002,
 					"verts": 524

@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 610,
+							"texid": 0
+						}, 
+						{
+							"polys": 274,
+							"texid": 1
+						}, 
+						{
+							"polys": 200,
+							"texid": 2
+						}
+					],
 					"name": "bulleta",
 					"polys": 1084,
 					"verts": 591
@@ -35,6 +49,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 124,
+							"texid": 1
+						}
+					],
 					"name": "atellub",
 					"polys": 124,
 					"verts": 82

@@ -25,6 +25,92 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 6,
+							"texid": 0
+						}, 
+						{
+							"polys": 54,
+							"texid": 1
+						}, 
+						{
+							"polys": 28,
+							"texid": 2
+						}, 
+						{
+							"polys": 130,
+							"texid": 3
+						}, 
+						{
+							"polys": 42,
+							"texid": 4
+						}, 
+						{
+							"polys": 24,
+							"texid": 5
+						}, 
+						{
+							"polys": 53,
+							"texid": 6
+						}, 
+						{
+							"polys": 22,
+							"texid": 7
+						}, 
+						{
+							"polys": 8,
+							"texid": 8
+						}, 
+						{
+							"polys": 13,
+							"texid": 9
+						}, 
+						{
+							"polys": 44,
+							"texid": 10
+						}, 
+						{
+							"polys": 24,
+							"texid": 11
+						}, 
+						{
+							"polys": 8,
+							"texid": 12
+						}, 
+						{
+							"polys": 8,
+							"texid": 13
+						}, 
+						{
+							"polys": 8,
+							"texid": 14
+						}, 
+						{
+							"polys": 8,
+							"texid": 15
+						}, 
+						{
+							"polys": 8,
+							"texid": 16
+						}, 
+						{
+							"polys": 16,
+							"texid": 17
+						}, 
+						{
+							"polys": 15,
+							"texid": 18
+						}, 
+						{
+							"polys": 18,
+							"texid": 19
+						}, 
+						{
+							"polys": 27,
+							"texid": 20
+						}
+					],
 					"name": "player_template_biped(HelmetF)1",
 					"polys": 564,
 					"verts": 293

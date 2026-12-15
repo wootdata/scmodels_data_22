@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2316,
+							"texid": 0
+						}
+					],
 					"name": "gabrielbody",
 					"polys": 2316,
 					"verts": 1173

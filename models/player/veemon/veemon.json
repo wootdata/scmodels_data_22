@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1840,
+							"texid": 0
+						}
+					],
 					"name": "vee_head2",
 					"polys": 1840,
 					"verts": 940
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2478,
+							"texid": 0
+						}
+					],
 					"name": "vee_body2",
 					"polys": 2478,
 					"verts": 1256

@@ -15,6 +15,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 127,
+							"texid": 0
+						}, 
+						{
+							"polys": 38,
+							"texid": 1
+						}, 
+						{
+							"polys": 78,
+							"texid": 2
+						}
+					],
 					"name": "intro_regular",
 					"polys": 243,
 					"verts": 142
@@ -25,6 +39,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 251,
+							"texid": 3
+						}, 
+						{
+							"polys": 66,
+							"texid": 0
+						}
+					],
 					"name": "intro_saw_head_wht",
 					"polys": 317,
 					"verts": 180
@@ -35,11 +59,18 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 138,
+							"texid": 4
+						}
+					],
 					"name": "MP5_reference",
 					"polys": 138,
 					"verts": 86
 				}, 
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0

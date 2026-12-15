@@ -20,6 +20,64 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 861,
+							"texid": 0
+						}, 
+						{
+							"polys": 68,
+							"texid": 1
+						}, 
+						{
+							"polys": 58,
+							"texid": 2
+						}, 
+						{
+							"polys": 399,
+							"texid": 3
+						}, 
+						{
+							"polys": 100,
+							"texid": 4
+						}, 
+						{
+							"polys": 284,
+							"texid": 5
+						}, 
+						{
+							"polys": 262,
+							"texid": 6
+						}, 
+						{
+							"polys": 520,
+							"texid": 7
+						}, 
+						{
+							"polys": 19,
+							"texid": 8
+						}, 
+						{
+							"polys": 384,
+							"texid": 9
+						}, 
+						{
+							"polys": 32,
+							"texid": 10
+						}, 
+						{
+							"polys": 100,
+							"texid": 11
+						}, 
+						{
+							"polys": 100,
+							"texid": 12
+						}, 
+						{
+							"polys": 100,
+							"texid": 13
+						}
+					],
 					"name": "miku_face",
 					"polys": 3287,
 					"verts": 1844
@@ -30,6 +88,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 582,
+							"texid": 1
+						}
+					],
 					"name": "ear_tail",
 					"polys": 582,
 					"verts": 315

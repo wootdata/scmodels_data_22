@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 20,
+							"texid": 0
+						}
+					],
 					"name": "fix_alt",
 					"polys": 20,
 					"verts": 60
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2,
+							"texid": 0
+						}
+					],
 					"name": "fix2",
 					"polys": 2,
 					"verts": 6
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1,
+							"texid": 0
+						}
+					],
 					"name": "fix3",
 					"polys": 1,
 					"verts": 3
@@ -55,6 +73,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1036,
+							"texid": 1
+						}, 
+						{
+							"polys": 824,
+							"texid": 2
+						}, 
+						{
+							"polys": 748,
+							"texid": 3
+						}, 
+						{
+							"polys": 784,
+							"texid": 4
+						}
+					],
 					"name": "Body_og",
 					"polys": 3392,
 					"verts": 1736
@@ -65,6 +101,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2564,
+							"texid": 5
+						}, 
+						{
+							"polys": 536,
+							"texid": 4
+						}
+					],
 					"name": "Legs_Hands",
 					"polys": 3100,
 					"verts": 1586
@@ -75,6 +121,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 506,
+							"texid": 6
+						}
+					],
 					"name": "Skirt",
 					"polys": 506,
 					"verts": 267
@@ -85,6 +137,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1868,
+							"texid": 7
+						}, 
+						{
+							"polys": 188,
+							"texid": 8
+						}
+					],
 					"name": "Cara",
 					"polys": 2056,
 					"verts": 1226
@@ -95,6 +157,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3462,
+							"texid": 9
+						}
+					],
 					"name": "hair",
 					"polys": 3462,
 					"verts": 1772

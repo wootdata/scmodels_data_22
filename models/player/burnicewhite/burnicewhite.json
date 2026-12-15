@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 40,
+							"texid": 0
+						}, 
+						{
+							"polys": 3000,
+							"texid": 1
+						}
+					],
 					"name": "Burnice1",
 					"polys": 3040,
 					"verts": 1741
@@ -30,6 +40,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2368,
+							"texid": 2
+						}
+					],
 					"name": "Burnice2",
 					"polys": 2368,
 					"verts": 1208
@@ -40,6 +56,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2670,
+							"texid": 2
+						}
+					],
 					"name": "Burnice3",
 					"polys": 2670,
 					"verts": 1459
@@ -50,6 +72,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3355,
+							"texid": 2
+						}
+					],
 					"name": "Burnice4",
 					"polys": 3355,
 					"verts": 1878
@@ -60,6 +88,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 4008,
+							"texid": 2
+						}
+					],
 					"name": "Burnice5",
 					"polys": 4008,
 					"verts": 2032
@@ -70,6 +104,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3762,
+							"texid": 2
+						}
+					],
 					"name": "Burnice6",
 					"polys": 3762,
 					"verts": 2007
@@ -80,6 +120,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1174,
+							"texid": 3
+						}
+					],
 					"name": "Burnice7",
 					"polys": 1174,
 					"verts": 336
@@ -90,6 +136,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 7546,
+							"texid": 3
+						}
+					],
 					"name": "Burnice8",
 					"polys": 7546,
 					"verts": 2000
@@ -100,6 +152,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 4038,
+							"texid": 3
+						}
+					],
 					"name": "Burnice9",
 					"polys": 4038,
 					"verts": 1206
@@ -110,6 +168,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 5394,
+							"texid": 3
+						}
+					],
 					"name": "Burnice10",
 					"polys": 5394,
 					"verts": 1511

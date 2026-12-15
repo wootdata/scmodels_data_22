@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 605,
+							"texid": 0
+						}
+					],
 					"name": "madotuki2_dummy",
 					"polys": 605,
 					"verts": 26
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2304,
+							"texid": 1
+						}
+					],
 					"name": "madotuki2_madotuki1",
 					"polys": 2304,
 					"verts": 1142
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1896,
+							"texid": 1
+						}
+					],
 					"name": "madotuki2",
 					"polys": 1896,
 					"verts": 974
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 408,
+							"texid": 1
+						}
+					],
 					"name": "madotuki2_neko",
 					"polys": 408,
 					"verts": 198

@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 176,
+							"texid": 0
+						}
+					],
 					"name": "Eyes",
 					"polys": 176,
 					"verts": 98
@@ -30,6 +36,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 720,
+							"texid": 1
+						}, 
+						{
+							"polys": 418,
+							"texid": 2
+						}
+					],
 					"name": "LeonM1",
 					"polys": 1138,
 					"verts": 769
@@ -40,6 +56,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1974,
+							"texid": 0
+						}
+					],
 					"name": "LeonM2",
 					"polys": 1974,
 					"verts": 1046
@@ -50,6 +72,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1124,
+							"texid": 3
+						}, 
+						{
+							"polys": 162,
+							"texid": 4
+						}, 
+						{
+							"polys": 434,
+							"texid": 5
+						}, 
+						{
+							"polys": 352,
+							"texid": 6
+						}, 
+						{
+							"polys": 128,
+							"texid": 7
+						}, 
+						{
+							"polys": 110,
+							"texid": 8
+						}, 
+						{
+							"polys": 350,
+							"texid": 9
+						}, 
+						{
+							"polys": 90,
+							"texid": 10
+						}
+					],
 					"name": "LeonM3",
 					"polys": 2750,
 					"verts": 1580
@@ -60,6 +116,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1184,
+							"texid": 11
+						}
+					],
 					"name": "Hands",
 					"polys": 1184,
 					"verts": 607

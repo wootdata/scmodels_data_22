@@ -20,11 +20,31 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 342,
+							"texid": 0
+						}, 
+						{
+							"polys": 2,
+							"texid": 1
+						}
+					],
 					"name": "Quake Guy",
 					"polys": 344,
 					"verts": 171
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 342,
+							"texid": 0
+						}, 
+						{
+							"polys": 2,
+							"texid": 1
+						}
+					],
 					"name": "Quake Guy",
 					"polys": 344,
 					"verts": 171

@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 26,
+							"texid": 0
+						}, 
+						{
+							"polys": 468,
+							"texid": 1
+						}, 
+						{
+							"polys": 1145,
+							"texid": 2
+						}
+					],
 					"name": "otis_body_reference",
 					"polys": 1639,
 					"verts": 882
@@ -35,6 +49,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 445,
+							"texid": 3
+						}, 
+						{
+							"polys": 176,
+							"texid": 2
+						}, 
+						{
+							"polys": 310,
+							"texid": 4
+						}
+					],
 					"name": "Otis_Head_WHT_01",
 					"polys": 931,
 					"verts": 498

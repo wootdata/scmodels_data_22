@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 384,
+							"texid": 0
+						}, 
+						{
+							"polys": 44,
+							"texid": 1
+						}
+					],
 					"name": "DM_CMDR_reference",
 					"polys": 428,
 					"verts": 230

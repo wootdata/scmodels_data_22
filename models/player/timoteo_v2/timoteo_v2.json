@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 411,
+							"texid": 0
+						}, 
+						{
+							"polys": 217,
+							"texid": 1
+						}
+					],
 					"name": "timoteo",
 					"polys": 628,
 					"verts": 299

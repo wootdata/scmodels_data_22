@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 78,
+							"texid": 0
+						}, 
+						{
+							"polys": 68,
+							"texid": 1
+						}, 
+						{
+							"polys": 122,
+							"texid": 2
+						}, 
+						{
+							"polys": 2330,
+							"texid": 3
+						}, 
+						{
+							"polys": 190,
+							"texid": 4
+						}
+					],
 					"name": "bd_cf_bs",
 					"polys": 2788,
 					"verts": 1499
@@ -35,11 +57,18 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 314,
+							"texid": 5
+						}
+					],
 					"name": "bomb_f",
 					"polys": 314,
 					"verts": 195

@@ -25,6 +25,60 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 82,
+							"texid": 0
+						}, 
+						{
+							"polys": 22,
+							"texid": 1
+						}, 
+						{
+							"polys": 80,
+							"texid": 2
+						}, 
+						{
+							"polys": 33,
+							"texid": 3
+						}, 
+						{
+							"polys": 19,
+							"texid": 4
+						}, 
+						{
+							"polys": 32,
+							"texid": 5
+						}, 
+						{
+							"polys": 40,
+							"texid": 6
+						}, 
+						{
+							"polys": 25,
+							"texid": 7
+						}, 
+						{
+							"polys": 22,
+							"texid": 8
+						}, 
+						{
+							"polys": 25,
+							"texid": 9
+						}, 
+						{
+							"polys": 54,
+							"texid": 10
+						}, 
+						{
+							"polys": 6,
+							"texid": 11
+						}, 
+						{
+							"polys": 25,
+							"texid": 12
+						}
+					],
 					"name": "ref_with_bone",
 					"polys": 465,
 					"verts": 241
@@ -35,6 +89,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 95,
+							"texid": 13
+						}, 
+						{
+							"polys": 121,
+							"texid": 14
+						}, 
+						{
+							"polys": 14,
+							"texid": 15
+						}, 
+						{
+							"polys": 12,
+							"texid": 16
+						}, 
+						{
+							"polys": 24,
+							"texid": 17
+						}, 
+						{
+							"polys": 9,
+							"texid": 18
+						}
+					],
 					"name": "SCI3_Template_Biped1(NerdHead)",
 					"polys": 275,
 					"verts": 159

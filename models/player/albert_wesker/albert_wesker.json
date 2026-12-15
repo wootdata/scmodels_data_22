@@ -20,6 +20,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2112,
+							"texid": 0
+						}, 
+						{
+							"polys": 505,
+							"texid": 1
+						}, 
+						{
+							"polys": 26,
+							"texid": 2
+						}
+					],
 					"name": "Wesker_Body01",
 					"polys": 2643,
 					"verts": 1433
@@ -30,6 +44,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1212,
+							"texid": 3
+						}, 
+						{
+							"polys": 1697,
+							"texid": 2
+						}
+					],
 					"name": "Wesker_Body02",
 					"polys": 2909,
 					"verts": 1998
@@ -40,6 +64,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1184,
+							"texid": 4
+						}
+					],
 					"name": "Wesker_Body03",
 					"polys": 1184,
 					"verts": 596
@@ -50,6 +80,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2743,
+							"texid": 5
+						}, 
+						{
+							"polys": 86,
+							"texid": 6
+						}, 
+						{
+							"polys": 820,
+							"texid": 7
+						}
+					],
 					"name": "Wesker_Head01",
 					"polys": 3649,
 					"verts": 1847
@@ -60,6 +104,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 8,
+							"texid": 8
+						}, 
+						{
+							"polys": 90,
+							"texid": 2
+						}, 
+						{
+							"polys": 670,
+							"texid": 9
+						}, 
+						{
+							"polys": 860,
+							"texid": 10
+						}
+					],
 					"name": "Wesker_Head02",
 					"polys": 1628,
 					"verts": 874

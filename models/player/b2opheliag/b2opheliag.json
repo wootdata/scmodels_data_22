@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1058,
+							"texid": 0
+						}
+					],
 					"name": "B2Ophelia",
 					"polys": 1058,
 					"verts": 567

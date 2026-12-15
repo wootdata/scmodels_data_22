@@ -20,11 +20,63 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1836,
+							"texid": 0
+						}, 
+						{
+							"polys": 98,
+							"texid": 1
+						}, 
+						{
+							"polys": 399,
+							"texid": 2
+						}, 
+						{
+							"polys": 452,
+							"texid": 3
+						}, 
+						{
+							"polys": 108,
+							"texid": 4
+						}, 
+						{
+							"polys": 70,
+							"texid": 5
+						}
+					],
 					"name": "DM_Gina_Head1",
 					"polys": 2963,
 					"verts": 1387
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 1836,
+							"texid": 0
+						}, 
+						{
+							"polys": 98,
+							"texid": 1
+						}, 
+						{
+							"polys": 399,
+							"texid": 2
+						}, 
+						{
+							"polys": 452,
+							"texid": 3
+						}, 
+						{
+							"polys": 108,
+							"texid": 4
+						}, 
+						{
+							"polys": 70,
+							"texid": 5
+						}
+					],
 					"name": "Gina_Hi-ResDM1",
 					"polys": 2963,
 					"verts": 1387

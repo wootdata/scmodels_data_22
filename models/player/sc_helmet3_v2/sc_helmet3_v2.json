@@ -20,6 +20,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 624,
+							"texid": 0
+						}, 
+						{
+							"polys": 22,
+							"texid": 1
+						}, 
+						{
+							"polys": 454,
+							"texid": 2
+						}, 
+						{
+							"polys": 176,
+							"texid": 3
+						}
+					],
 					"name": "sc_helmet3_HEV_male_legs_reference",
 					"polys": 1276,
 					"verts": 649
@@ -30,6 +48,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 803,
+							"texid": 4
+						}, 
+						{
+							"polys": 256,
+							"texid": 5
+						}, 
+						{
+							"polys": 102,
+							"texid": 6
+						}, 
+						{
+							"polys": 70,
+							"texid": 7
+						}, 
+						{
+							"polys": 324,
+							"texid": 8
+						}, 
+						{
+							"polys": 46,
+							"texid": 0
+						}, 
+						{
+							"polys": 671,
+							"texid": 2
+						}, 
+						{
+							"polys": 299,
+							"texid": 3
+						}
+					],
 					"name": "sc_helmet3_HEV_male_torso_plating_reference",
 					"polys": 2571,
 					"verts": 1308
@@ -40,6 +92,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 186,
+							"texid": 2
+						}, 
+						{
+							"polys": 56,
+							"texid": 9
+						}, 
+						{
+							"polys": 154,
+							"texid": 10
+						}, 
+						{
+							"polys": 25,
+							"texid": 11
+						}, 
+						{
+							"polys": 35,
+							"texid": 12
+						}, 
+						{
+							"polys": 20,
+							"texid": 13
+						}, 
+						{
+							"polys": 20,
+							"texid": 4
+						}
+					],
 					"name": "sc_helmet3_HEV_helmet2_head_reference",
 					"polys": 496,
 					"verts": 270

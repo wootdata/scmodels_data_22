@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 195,
+							"texid": 0
+						}, 
+						{
+							"polys": 66,
+							"texid": 1
+						}, 
+						{
+							"polys": 11,
+							"texid": 2
+						}
+					],
 					"name": "body",
 					"polys": 272,
 					"verts": 142
@@ -35,6 +49,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 37,
+							"texid": 1
+						}, 
+						{
+							"polys": 94,
+							"texid": 3
+						}
+					],
 					"name": "arm_r",
 					"polys": 131,
 					"verts": 78
@@ -45,6 +69,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 51,
+							"texid": 1
+						}, 
+						{
+							"polys": 94,
+							"texid": 3
+						}
+					],
 					"name": "arm_l2",
 					"polys": 145,
 					"verts": 85
@@ -55,6 +89,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 45,
+							"texid": 1
+						}, 
+						{
+							"polys": 13,
+							"texid": 2
+						}
+					],
 					"name": "arm_l1",
 					"polys": 58,
 					"verts": 31
@@ -65,6 +109,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 14,
+							"texid": 1
+						}
+					],
 					"name": "seite1",
 					"polys": 14,
 					"verts": 13
@@ -75,6 +125,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 102,
+							"texid": 4
+						}, 
+						{
+							"polys": 23,
+							"texid": 2
+						}
+					],
 					"name": "head3",
 					"polys": 125,
 					"verts": 66
@@ -85,6 +145,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 72,
+							"texid": 4
+						}, 
+						{
+							"polys": 22,
+							"texid": 2
+						}
+					],
 					"name": "head1",
 					"polys": 94,
 					"verts": 49
@@ -95,6 +165,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 90,
+							"texid": 4
+						}, 
+						{
+							"polys": 17,
+							"texid": 2
+						}
+					],
 					"name": "head2",
 					"polys": 107,
 					"verts": 56
@@ -105,6 +185,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 123,
+							"texid": 1
+						}, 
+						{
+							"polys": 25,
+							"texid": 4
+						}, 
+						{
+							"polys": 34,
+							"texid": 2
+						}
+					],
 					"name": "upper",
 					"polys": 182,
 					"verts": 101

@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1422,
+							"texid": 0
+						}, 
+						{
+							"polys": 24,
+							"texid": 1
+						}, 
+						{
+							"polys": 834,
+							"texid": 2
+						}, 
+						{
+							"polys": 200,
+							"texid": 3
+						}, 
+						{
+							"polys": 18,
+							"texid": 4
+						}, 
+						{
+							"polys": 198,
+							"texid": 5
+						}
+					],
 					"name": "Rouge_nohands",
 					"polys": 2696,
 					"verts": 1424

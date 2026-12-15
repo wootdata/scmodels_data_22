@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 883,
+							"texid": 0
+						}, 
+						{
+							"polys": 133,
+							"texid": 1
+						}, 
+						{
+							"polys": 61,
+							"texid": 2
+						}, 
+						{
+							"polys": 177,
+							"texid": 3
+						}
+					],
 					"name": "SHU_BODY",
 					"polys": 1254,
 					"verts": 682
@@ -35,6 +53,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 74,
+							"texid": 4
+						}, 
+						{
+							"polys": 74,
+							"texid": 5
+						}, 
+						{
+							"polys": 1045,
+							"texid": 1
+						}
+					],
 					"name": "SHU_BODY1",
 					"polys": 1193,
 					"verts": 717
@@ -45,6 +77,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 296,
+							"texid": 0
+						}
+					],
 					"name": "SHU_EXTRA",
 					"polys": 296,
 					"verts": 191
@@ -55,6 +93,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 981,
+							"texid": 1
+						}, 
+						{
+							"polys": 204,
+							"texid": 6
+						}
+					],
 					"name": "SHU_HEAD",
 					"polys": 1185,
 					"verts": 617

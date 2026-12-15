@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2446,
+							"texid": 0
+						}, 
+						{
+							"polys": 56,
+							"texid": 1
+						}
+					],
 					"name": "she-venom_model",
 					"polys": 2502,
 					"verts": 1280

@@ -20,11 +20,31 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 234,
+							"texid": 0
+						}, 
+						{
+							"polys": 302,
+							"texid": 1
+						}
+					],
 					"name": "Pris",
 					"polys": 536,
 					"verts": 275
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 234,
+							"texid": 0
+						}, 
+						{
+							"polys": 302,
+							"texid": 1
+						}
+					],
 					"name": "Pris",
 					"polys": 536,
 					"verts": 275

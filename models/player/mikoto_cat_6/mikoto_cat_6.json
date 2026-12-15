@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 28,
+							"texid": 0
+						}, 
+						{
+							"polys": 90,
+							"texid": 1
+						}, 
+						{
+							"polys": 2448,
+							"texid": 2
+						}
+					],
 					"name": "head1",
 					"polys": 2566,
 					"verts": 1349
@@ -35,6 +49,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 836,
+							"texid": 2
+						}, 
+						{
+							"polys": 764,
+							"texid": 3
+						}
+					],
 					"name": "head2",
 					"polys": 1600,
 					"verts": 1060
@@ -45,6 +69,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1806,
+							"texid": 4
+						}
+					],
 					"name": "head3",
 					"polys": 1806,
 					"verts": 955
@@ -55,6 +85,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2448,
+							"texid": 5
+						}
+					],
 					"name": "line",
 					"polys": 2448,
 					"verts": 1263
@@ -65,6 +101,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2039,
+							"texid": 6
+						}
+					],
 					"name": "hair1",
 					"polys": 2039,
 					"verts": 1079
@@ -75,6 +117,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2499,
+							"texid": 7
+						}
+					],
 					"name": "hair2",
 					"polys": 2499,
 					"verts": 1361
@@ -85,6 +133,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1629,
+							"texid": 7
+						}
+					],
 					"name": "hair3",
 					"polys": 1629,
 					"verts": 894
@@ -95,6 +149,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1692,
+							"texid": 8
+						}
+					],
 					"name": "Hime_Cat_1_Hime_Cat_cat2",
 					"polys": 1692,
 					"verts": 958
@@ -105,6 +165,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 38,
+							"texid": 9
+						}, 
+						{
+							"polys": 336,
+							"texid": 10
+						}, 
+						{
+							"polys": 476,
+							"texid": 11
+						}
+					],
 					"name": "Hime_Cat_1_Hime_Cat_body",
 					"polys": 850,
 					"verts": 439
@@ -115,6 +189,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1772,
+							"texid": 8
+						}
+					],
 					"name": "Hime_Cat_1_Hime_Cat_cat3",
 					"polys": 1772,
 					"verts": 998
@@ -125,6 +205,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 284,
+							"texid": 12
+						}, 
+						{
+							"polys": 376,
+							"texid": 8
+						}, 
+						{
+							"polys": 1280,
+							"texid": 13
+						}, 
+						{
+							"polys": 942,
+							"texid": 14
+						}
+					],
 					"name": "Hime_Cat_1_Hime_Cat_cat1",
 					"polys": 2882,
 					"verts": 1578

@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 815,
+							"texid": 0
+						}
+					],
 					"name": "1b1",
 					"polys": 815,
 					"verts": 350
@@ -30,6 +36,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 776,
+							"texid": 0
+						}
+					],
 					"name": "1b11",
 					"polys": 776,
 					"verts": 327
@@ -40,6 +52,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 605,
+							"texid": 0
+						}
+					],
 					"name": "1b111",
 					"polys": 605,
 					"verts": 43
@@ -50,6 +68,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 227,
+							"texid": 0
+						}
+					],
 					"name": "1b2",
 					"polys": 227,
 					"verts": 149
@@ -60,6 +84,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2081,
+							"texid": 1
+						}, 
+						{
+							"polys": 378,
+							"texid": 2
+						}, 
+						{
+							"polys": 487,
+							"texid": 3
+						}, 
+						{
+							"polys": 163,
+							"texid": 4
+						}
+					],
 					"name": "2f",
 					"polys": 3109,
 					"verts": 1806
@@ -70,6 +112,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2242,
+							"texid": 5
+						}
+					],
 					"name": "3h",
 					"polys": 2242,
 					"verts": 1131
@@ -80,6 +128,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1312,
+							"texid": 6
+						}
+					],
 					"name": "4p",
 					"polys": 1312,
 					"verts": 712
@@ -90,6 +144,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2228,
+							"texid": 7
+						}, 
+						{
+							"polys": 274,
+							"texid": 8
+						}
+					],
 					"name": "5qz",
 					"polys": 2502,
 					"verts": 1360
@@ -100,6 +164,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 158,
+							"texid": 3
+						}, 
+						{
+							"polys": 2408,
+							"texid": 9
+						}
+					],
 					"name": "6s",
 					"polys": 2566,
 					"verts": 1422
@@ -110,6 +184,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1158,
+							"texid": 10
+						}, 
+						{
+							"polys": 1357,
+							"texid": 11
+						}
+					],
 					"name": "7s",
 					"polys": 2515,
 					"verts": 1326

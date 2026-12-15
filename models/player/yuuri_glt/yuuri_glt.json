@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2212,
+							"texid": 0
+						}
+					],
 					"name": "damn4",
 					"polys": 2212,
 					"verts": 1214
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 4052,
+							"texid": 1
+						}
+					],
 					"name": "damn3",
 					"polys": 4052,
 					"verts": 2042
@@ -45,6 +57,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 4320,
+							"texid": 0
+						}, 
+						{
+							"polys": 652,
+							"texid": 1
+						}
+					],
 					"name": "damn2",
 					"polys": 4972,
 					"verts": 1978
@@ -55,6 +77,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3682,
+							"texid": 1
+						}
+					],
 					"name": "damn1",
 					"polys": 3682,
 					"verts": 1903

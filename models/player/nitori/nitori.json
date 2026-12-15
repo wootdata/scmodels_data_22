@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 166,
+							"texid": 0
+						}, 
+						{
+							"polys": 2823,
+							"texid": 1
+						}, 
+						{
+							"polys": 194,
+							"texid": 2
+						}, 
+						{
+							"polys": 66,
+							"texid": 3
+						}, 
+						{
+							"polys": 58,
+							"texid": 4
+						}
+					],
 					"name": "nitori1",
 					"polys": 3307,
 					"verts": 1844
@@ -35,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1984,
+							"texid": 0
+						}
+					],
 					"name": "nitori2",
 					"polys": 1984,
 					"verts": 1171
@@ -45,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1608,
+							"texid": 1
+						}
+					],
 					"name": "nitori3",
 					"polys": 1608,
 					"verts": 694
@@ -55,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1250,
+							"texid": 0
+						}
+					],
 					"name": "nitori4",
 					"polys": 1250,
 					"verts": 670
@@ -65,6 +105,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 864,
+							"texid": 0
+						}
+					],
 					"name": "nitori5",
 					"polys": 864,
 					"verts": 492

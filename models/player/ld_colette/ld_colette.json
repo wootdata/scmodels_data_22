@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 486,
+							"texid": 0
+						}
+					],
 					"name": "Gina_Hi-ResDM1",
 					"polys": 486,
 					"verts": 255
@@ -35,6 +41,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 252,
+							"texid": 1
+						}, 
+						{
+							"polys": 111,
+							"texid": 2
+						}, 
+						{
+							"polys": 63,
+							"texid": 3
+						}
+					],
 					"name": "PLAYER_Template_Biped(Coltette_Head)2",
 					"polys": 426,
 					"verts": 234

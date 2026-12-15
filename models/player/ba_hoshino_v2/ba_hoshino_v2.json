@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 552,
+							"texid": 0
+						}
+					],
 					"name": "op",
 					"polys": 552,
 					"verts": 284
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2874,
+							"texid": 1
+						}
+					],
 					"name": "hair1",
 					"polys": 2874,
 					"verts": 1457
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3029,
+							"texid": 1
+						}
+					],
 					"name": "hair2",
 					"polys": 3029,
 					"verts": 1542
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1227,
+							"texid": 2
+						}
+					],
 					"name": "outline3a",
 					"polys": 1227,
 					"verts": 1115
@@ -65,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1269,
+							"texid": 2
+						}
+					],
 					"name": "outline3b",
 					"polys": 1269,
 					"verts": 1149
@@ -75,6 +105,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 166,
+							"texid": 3
+						}, 
+						{
+							"polys": 540,
+							"texid": 4
+						}, 
+						{
+							"polys": 134,
+							"texid": 1
+						}, 
+						{
+							"polys": 2496,
+							"texid": 5
+						}, 
+						{
+							"polys": 48,
+							"texid": 6
+						}, 
+						{
+							"polys": 32,
+							"texid": 7
+						}
+					],
 					"name": "body1",
 					"polys": 3416,
 					"verts": 1955
@@ -85,6 +141,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 948,
+							"texid": 8
+						}, 
+						{
+							"polys": 1664,
+							"texid": 9
+						}
+					],
 					"name": "outline1",
 					"polys": 2612,
 					"verts": 1625
@@ -95,6 +161,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 946,
+							"texid": 5
+						}
+					],
 					"name": "skirt",
 					"polys": 946,
 					"verts": 526
@@ -105,6 +177,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 502,
+							"texid": 9
+						}
+					],
 					"name": "outline2",
 					"polys": 502,
 					"verts": 370

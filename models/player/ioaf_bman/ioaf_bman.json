@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1440,
+							"texid": 0
+						}
+					],
 					"name": "hair_baitman",
 					"polys": 1440,
 					"verts": 1653
@@ -35,6 +41,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 508,
+							"texid": 1
+						}, 
+						{
+							"polys": 276,
+							"texid": 2
+						}
+					],
 					"name": "inside_baitman",
 					"polys": 784,
 					"verts": 402
@@ -45,6 +61,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2014,
+							"texid": 3
+						}, 
+						{
+							"polys": 264,
+							"texid": 4
+						}, 
+						{
+							"polys": 136,
+							"texid": 5
+						}
+					],
 					"name": "batman2",
 					"polys": 2414,
 					"verts": 1280
@@ -55,6 +85,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 286,
+							"texid": 6
+						}, 
+						{
+							"polys": 168,
+							"texid": 7
+						}, 
+						{
+							"polys": 140,
+							"texid": 8
+						}, 
+						{
+							"polys": 184,
+							"texid": 9
+						}, 
+						{
+							"polys": 950,
+							"texid": 10
+						}, 
+						{
+							"polys": 80,
+							"texid": 11
+						}
+					],
 					"name": "upper_batman",
 					"polys": 1808,
 					"verts": 960
@@ -65,6 +121,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 330,
+							"texid": 12
+						}, 
+						{
+							"polys": 260,
+							"texid": 13
+						}, 
+						{
+							"polys": 208,
+							"texid": 14
+						}, 
+						{
+							"polys": 320,
+							"texid": 15
+						}, 
+						{
+							"polys": 78,
+							"texid": 16
+						}, 
+						{
+							"polys": 1138,
+							"texid": 17
+						}
+					],
 					"name": "lower_batman",
 					"polys": 2334,
 					"verts": 1381
@@ -75,6 +157,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 124,
+							"texid": 18
+						}
+					],
 					"name": "part_monitor",
 					"polys": 124,
 					"verts": 64
@@ -85,6 +173,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 44,
+							"texid": 19
+						}
+					],
 					"name": "teammark",
 					"polys": 44,
 					"verts": 28

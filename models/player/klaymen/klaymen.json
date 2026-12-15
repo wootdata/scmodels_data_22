@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 752,
+							"texid": 0
+						}, 
+						{
+							"polys": 410,
+							"texid": 1
+						}, 
+						{
+							"polys": 12,
+							"texid": 2
+						}, 
+						{
+							"polys": 28,
+							"texid": 3
+						}
+					],
 					"name": "vip",
 					"polys": 1202,
 					"verts": 640

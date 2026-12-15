@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2239,
+							"texid": 0
+						}
+					],
 					"name": "momiji1a",
 					"polys": 2239,
 					"verts": 1193
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3457,
+							"texid": 0
+						}
+					],
 					"name": "momiji2a",
 					"polys": 3457,
 					"verts": 1843
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1852,
+							"texid": 0
+						}
+					],
 					"name": "momiji3",
 					"polys": 1852,
 					"verts": 967

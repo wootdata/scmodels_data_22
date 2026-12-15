@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1508,
+							"texid": 0
+						}, 
+						{
+							"polys": 172,
+							"texid": 1
+						}, 
+						{
+							"polys": 112,
+							"texid": 2
+						}
+					],
 					"name": "woop_body",
 					"polys": 1792,
 					"verts": 955
@@ -35,6 +49,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1460,
+							"texid": 1
+						}
+					],
 					"name": "woop_ol",
 					"polys": 1460,
 					"verts": 775

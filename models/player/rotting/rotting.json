@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1012,
+							"texid": 0
+						}, 
+						{
+							"polys": 150,
+							"texid": 1
+						}
+					],
 					"name": "cc3",
 					"polys": 1162,
 					"verts": 584

@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 12,
+							"texid": 0
+						}, 
+						{
+							"polys": 114,
+							"texid": 1
+						}, 
+						{
+							"polys": 1101,
+							"texid": 2
+						}
+					],
 					"name": "bear_body",
 					"polys": 1227,
 					"verts": 624
@@ -35,6 +49,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 625,
+							"texid": 3
+						}, 
+						{
+							"polys": 84,
+							"texid": 4
+						}, 
+						{
+							"polys": 846,
+							"texid": 5
+						}, 
+						{
+							"polys": 120,
+							"texid": 6
+						}, 
+						{
+							"polys": 1018,
+							"texid": 7
+						}
+					],
 					"name": "bear_head",
 					"polys": 2693,
 					"verts": 1473

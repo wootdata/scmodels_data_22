@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 316,
+							"texid": 0
+						}, 
+						{
+							"polys": 436,
+							"texid": 1
+						}, 
+						{
+							"polys": 20,
+							"texid": 2
+						}, 
+						{
+							"polys": 32,
+							"texid": 3
+						}
+					],
 					"name": "leon_head1",
 					"polys": 804,
 					"verts": 465
@@ -35,6 +53,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2341,
+							"texid": 4
+						}
+					],
 					"name": "leon_head2",
 					"polys": 2341,
 					"verts": 1199
@@ -45,6 +69,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 168,
+							"texid": 5
+						}, 
+						{
+							"polys": 140,
+							"texid": 6
+						}, 
+						{
+							"polys": 950,
+							"texid": 7
+						}, 
+						{
+							"polys": 80,
+							"texid": 8
+						}, 
+						{
+							"polys": 286,
+							"texid": 9
+						}, 
+						{
+							"polys": 64,
+							"texid": 10
+						}, 
+						{
+							"polys": 184,
+							"texid": 11
+						}
+					],
 					"name": "upper_short_uniform",
 					"polys": 1872,
 					"verts": 1024
@@ -55,6 +109,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 330,
+							"texid": 12
+						}, 
+						{
+							"polys": 260,
+							"texid": 13
+						}, 
+						{
+							"polys": 208,
+							"texid": 14
+						}, 
+						{
+							"polys": 320,
+							"texid": 15
+						}, 
+						{
+							"polys": 78,
+							"texid": 16
+						}, 
+						{
+							"polys": 1138,
+							"texid": 17
+						}
+					],
 					"name": "low_uniform",
 					"polys": 2334,
 					"verts": 1380
@@ -65,6 +145,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 162,
+							"texid": 18
+						}
+					],
 					"name": "prop_knife",
 					"polys": 162,
 					"verts": 94
@@ -75,6 +161,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 810,
+							"texid": 19
+						}
+					],
 					"name": "prop_hand_equip",
 					"polys": 810,
 					"verts": 460
@@ -85,6 +177,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 216,
+							"texid": 20
+						}
+					],
 					"name": "prop_glasses",
 					"polys": 216,
 					"verts": 116
@@ -95,6 +193,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 44,
+							"texid": 21
+						}
+					],
 					"name": "teammark",
 					"polys": 44,
 					"verts": 28

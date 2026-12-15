@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 708,
+							"texid": 0
+						}, 
+						{
+							"polys": 6,
+							"texid": 1
+						}
+					],
 					"name": "HD_MEDIC_reference",
 					"polys": 714,
 					"verts": 360

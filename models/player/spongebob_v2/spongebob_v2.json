@@ -20,6 +20,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 556,
+							"texid": 0
+						}, 
+						{
+							"polys": 8,
+							"texid": 1
+						}, 
+						{
+							"polys": 264,
+							"texid": 2
+						}, 
+						{
+							"polys": 304,
+							"texid": 3
+						}
+					],
 					"name": "SpongeBob",
 					"polys": 1132,
 					"verts": 584

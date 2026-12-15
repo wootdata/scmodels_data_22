@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 642,
+							"texid": 0
+						}, 
+						{
+							"polys": 140,
+							"texid": 1
+						}
+					],
 					"name": "DM_Drill_reference",
 					"polys": 782,
 					"verts": 416

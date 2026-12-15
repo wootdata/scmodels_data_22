@@ -15,6 +15,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 112,
+							"texid": 0
+						}, 
+						{
+							"polys": 1116,
+							"texid": 1
+						}, 
+						{
+							"polys": 826,
+							"texid": 2
+						}, 
+						{
+							"polys": 34,
+							"texid": 3
+						}, 
+						{
+							"polys": 618,
+							"texid": 4
+						}, 
+						{
+							"polys": 108,
+							"texid": 5
+						}
+					],
 					"name": "terror",
 					"polys": 2814,
 					"verts": 1581
@@ -25,11 +51,18 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 44,
+							"texid": 6
+						}
+					],
 					"name": "bomb",
 					"polys": 44,
 					"verts": 24

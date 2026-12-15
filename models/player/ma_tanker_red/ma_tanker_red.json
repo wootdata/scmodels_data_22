@@ -15,6 +15,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1649,
+							"texid": 0
+						}
+					],
 					"name": "tanker_red",
 					"polys": 1649,
 					"verts": 826

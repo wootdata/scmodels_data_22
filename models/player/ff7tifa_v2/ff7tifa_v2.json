@@ -25,6 +25,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 178,
+							"texid": 0
+						}, 
+						{
+							"polys": 122,
+							"texid": 1
+						}, 
+						{
+							"polys": 96,
+							"texid": 2
+						}, 
+						{
+							"polys": 176,
+							"texid": 3
+						}, 
+						{
+							"polys": 116,
+							"texid": 4
+						}, 
+						{
+							"polys": 68,
+							"texid": 5
+						}, 
+						{
+							"polys": 225,
+							"texid": 6
+						}, 
+						{
+							"polys": 222,
+							"texid": 7
+						}
+					],
 					"name": "tifa",
 					"polys": 1203,
 					"verts": 651

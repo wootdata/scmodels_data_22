@@ -20,6 +20,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 93,
+							"texid": 0
+						}, 
+						{
+							"polys": 458,
+							"texid": 1
+						}, 
+						{
+							"polys": 62,
+							"texid": 2
+						}, 
+						{
+							"polys": 159,
+							"texid": 3
+						}, 
+						{
+							"polys": 216,
+							"texid": 4
+						}
+					],
 					"name": "siege",
 					"polys": 988,
 					"verts": 549

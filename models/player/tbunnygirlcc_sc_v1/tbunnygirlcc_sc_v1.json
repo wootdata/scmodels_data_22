@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3352,
+							"texid": 0
+						}
+					],
 					"name": "bunny",
 					"polys": 3352,
 					"verts": 1691

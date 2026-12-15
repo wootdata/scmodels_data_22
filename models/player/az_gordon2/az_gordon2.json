@@ -25,6 +25,96 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 6,
+							"texid": 0
+						}, 
+						{
+							"polys": 144,
+							"texid": 1
+						}, 
+						{
+							"polys": 42,
+							"texid": 2
+						}, 
+						{
+							"polys": 24,
+							"texid": 3
+						}, 
+						{
+							"polys": 53,
+							"texid": 4
+						}, 
+						{
+							"polys": 22,
+							"texid": 5
+						}, 
+						{
+							"polys": 8,
+							"texid": 6
+						}, 
+						{
+							"polys": 13,
+							"texid": 7
+						}, 
+						{
+							"polys": 16,
+							"texid": 8
+						}, 
+						{
+							"polys": 44,
+							"texid": 9
+						}, 
+						{
+							"polys": 24,
+							"texid": 10
+						}, 
+						{
+							"polys": 8,
+							"texid": 11
+						}, 
+						{
+							"polys": 8,
+							"texid": 12
+						}, 
+						{
+							"polys": 8,
+							"texid": 13
+						}, 
+						{
+							"polys": 54,
+							"texid": 14
+						}, 
+						{
+							"polys": 28,
+							"texid": 15
+						}, 
+						{
+							"polys": 8,
+							"texid": 16
+						}, 
+						{
+							"polys": 37,
+							"texid": 17
+						}, 
+						{
+							"polys": 82,
+							"texid": 18
+						}, 
+						{
+							"polys": 12,
+							"texid": 19
+						}, 
+						{
+							"polys": 11,
+							"texid": 20
+						}, 
+						{
+							"polys": 12,
+							"texid": 21
+						}
+					],
 					"name": "player_template_biped(Gordon_Head)1",
 					"polys": 664,
 					"verts": 363

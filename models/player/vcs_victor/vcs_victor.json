@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 562,
+							"texid": 0
+						}
+					],
 					"name": "VANCE_HEAD",
 					"polys": 562,
 					"verts": 292
@@ -35,6 +41,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 336,
+							"texid": 1
+						}, 
+						{
+							"polys": 88,
+							"texid": 2
+						}
+					],
 					"name": "VANCE_PANTS",
 					"polys": 424,
 					"verts": 219
@@ -45,6 +61,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 204,
+							"texid": 3
+						}, 
+						{
+							"polys": 134,
+							"texid": 4
+						}, 
+						{
+							"polys": 156,
+							"texid": 5
+						}, 
+						{
+							"polys": 124,
+							"texid": 6
+						}, 
+						{
+							"polys": 4,
+							"texid": 1
+						}, 
+						{
+							"polys": 36,
+							"texid": 7
+						}
+					],
 					"name": "VANCE_TORSO",
 					"polys": 658,
 					"verts": 349

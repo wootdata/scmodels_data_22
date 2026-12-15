@@ -25,6 +25,92 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 30,
+							"texid": 0
+						}, 
+						{
+							"polys": 67,
+							"texid": 1
+						}, 
+						{
+							"polys": 24,
+							"texid": 2
+						}, 
+						{
+							"polys": 43,
+							"texid": 3
+						}, 
+						{
+							"polys": 12,
+							"texid": 4
+						}, 
+						{
+							"polys": 20,
+							"texid": 5
+						}, 
+						{
+							"polys": 48,
+							"texid": 6
+						}, 
+						{
+							"polys": 62,
+							"texid": 7
+						}, 
+						{
+							"polys": 24,
+							"texid": 8
+						}, 
+						{
+							"polys": 102,
+							"texid": 9
+						}, 
+						{
+							"polys": 6,
+							"texid": 10
+						}, 
+						{
+							"polys": 99,
+							"texid": 11
+						}, 
+						{
+							"polys": 31,
+							"texid": 12
+						}, 
+						{
+							"polys": 2,
+							"texid": 13
+						}, 
+						{
+							"polys": 33,
+							"texid": 14
+						}, 
+						{
+							"polys": 31,
+							"texid": 15
+						}, 
+						{
+							"polys": 6,
+							"texid": 16
+						}, 
+						{
+							"polys": 6,
+							"texid": 17
+						}, 
+						{
+							"polys": 3,
+							"texid": 18
+						}, 
+						{
+							"polys": 6,
+							"texid": 19
+						}, 
+						{
+							"polys": 12,
+							"texid": 20
+						}
+					],
 					"name": "th_grunt_j",
 					"polys": 667,
 					"verts": 365

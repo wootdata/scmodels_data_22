@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 384,
+							"texid": 0
+						}, 
+						{
+							"polys": 512,
+							"texid": 1
+						}, 
+						{
+							"polys": 512,
+							"texid": 2
+						}, 
+						{
+							"polys": 896,
+							"texid": 3
+						}, 
+						{
+							"polys": 60,
+							"texid": 4
+						}, 
+						{
+							"polys": 846,
+							"texid": 5
+						}
+					],
 					"name": "Miku1",
 					"polys": 3210,
 					"verts": 1774
@@ -35,6 +61,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1410,
+							"texid": 6
+						}, 
+						{
+							"polys": 808,
+							"texid": 7
+						}, 
+						{
+							"polys": 1440,
+							"texid": 8
+						}
+					],
 					"name": "Miku2",
 					"polys": 3658,
 					"verts": 1935
@@ -45,6 +85,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2228,
+							"texid": 9
+						}, 
+						{
+							"polys": 900,
+							"texid": 10
+						}
+					],
 					"name": "Miku3",
 					"polys": 3128,
 					"verts": 1712
@@ -55,6 +105,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 460,
+							"texid": 9
+						}, 
+						{
+							"polys": 184,
+							"texid": 11
+						}, 
+						{
+							"polys": 396,
+							"texid": 12
+						}, 
+						{
+							"polys": 176,
+							"texid": 5
+						}, 
+						{
+							"polys": 32,
+							"texid": 13
+						}, 
+						{
+							"polys": 4,
+							"texid": 14
+						}, 
+						{
+							"polys": 818,
+							"texid": 15
+						}, 
+						{
+							"polys": 8,
+							"texid": 16
+						}
+					],
 					"name": "Miku4",
 					"polys": 2078,
 					"verts": 1240
@@ -65,6 +149,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3265,
+							"texid": 17
+						}
+					],
 					"name": "Miku5",
 					"polys": 3265,
 					"verts": 1751
@@ -75,6 +165,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2728,
+							"texid": 17
+						}
+					],
 					"name": "Miku6",
 					"polys": 2728,
 					"verts": 1652
@@ -85,6 +181,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2814,
+							"texid": 17
+						}
+					],
 					"name": "Miku7",
 					"polys": 2814,
 					"verts": 1480

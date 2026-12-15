@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 212,
+							"texid": 0
+						}, 
+						{
+							"polys": 58,
+							"texid": 1
+						}, 
+						{
+							"polys": 58,
+							"texid": 2
+						}
+					],
 					"name": "ba90",
 					"polys": 328,
 					"verts": 126

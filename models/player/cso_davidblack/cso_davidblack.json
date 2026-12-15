@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1862,
+							"texid": 0
+						}
+					],
 					"name": "NEXON_CSO_NEW_TR",
 					"polys": 1862,
 					"verts": 984

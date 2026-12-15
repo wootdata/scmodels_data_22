@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1600,
+							"texid": 0
+						}
+					],
 					"name": "Fassn_grenades_reference",
 					"polys": 1600,
 					"verts": 839
@@ -35,6 +41,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 707,
+							"texid": 1
+						}, 
+						{
+							"polys": 2039,
+							"texid": 2
+						}, 
+						{
+							"polys": 590,
+							"texid": 3
+						}
+					],
 					"name": "Fassn_body_skin_reference",
 					"polys": 3336,
 					"verts": 1707

@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 8,
+							"texid": 0
+						}, 
+						{
+							"polys": 2444,
+							"texid": 1
+						}, 
+						{
+							"polys": 44,
+							"texid": 2
+						}
+					],
 					"name": "demoman_head1",
 					"polys": 2496,
 					"verts": 1302
@@ -35,6 +49,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 167,
+							"texid": 0
+						}, 
+						{
+							"polys": 1794,
+							"texid": 1
+						}
+					],
 					"name": "demoman_head2",
 					"polys": 1961,
 					"verts": 1068
@@ -45,6 +69,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1366,
+							"texid": 0
+						}
+					],
 					"name": "demoman_chest",
 					"polys": 1366,
 					"verts": 716
@@ -55,6 +85,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1203,
+							"texid": 0
+						}
+					],
 					"name": "demoman_leg",
 					"polys": 1203,
 					"verts": 648
@@ -65,6 +101,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1428,
+							"texid": 0
+						}
+					],
 					"name": "grenades",
 					"polys": 1428,
 					"verts": 726

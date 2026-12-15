@@ -20,6 +20,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 654,
+							"texid": 0
+						}, 
+						{
+							"polys": 1396,
+							"texid": 1
+						}, 
+						{
+							"polys": 589,
+							"texid": 2
+						}
+					],
 					"name": "aki",
 					"polys": 2639,
 					"verts": 1250

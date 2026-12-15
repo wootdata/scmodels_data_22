@@ -20,6 +20,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 60,
+							"texid": 0
+						}, 
+						{
+							"polys": 354,
+							"texid": 1
+						}, 
+						{
+							"polys": 3146,
+							"texid": 2
+						}
+					],
 					"name": "MarioHalloween",
 					"polys": 3560,
 					"verts": 1842

@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 378,
+							"texid": 0
+						}, 
+						{
+							"polys": 1880,
+							"texid": 1
+						}, 
+						{
+							"polys": 960,
+							"texid": 2
+						}, 
+						{
+							"polys": 652,
+							"texid": 3
+						}
+					],
 					"name": "noit",
 					"polys": 3870,
 					"verts": 1952

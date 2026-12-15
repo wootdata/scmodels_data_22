@@ -25,6 +25,52 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 122,
+							"texid": 0
+						}, 
+						{
+							"polys": 161,
+							"texid": 1
+						}, 
+						{
+							"polys": 386,
+							"texid": 2
+						}, 
+						{
+							"polys": 238,
+							"texid": 3
+						}, 
+						{
+							"polys": 56,
+							"texid": 4
+						}, 
+						{
+							"polys": 516,
+							"texid": 5
+						}, 
+						{
+							"polys": 245,
+							"texid": 6
+						}, 
+						{
+							"polys": 460,
+							"texid": 7
+						}, 
+						{
+							"polys": 88,
+							"texid": 8
+						}, 
+						{
+							"polys": 32,
+							"texid": 9
+						}, 
+						{
+							"polys": 36,
+							"texid": 10
+						}
+					],
 					"name": "grunt_mp_blk_ref",
 					"polys": 2340,
 					"verts": 1310

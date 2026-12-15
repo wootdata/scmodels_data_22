@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 992,
+							"texid": 0
+						}, 
+						{
+							"polys": 448,
+							"texid": 1
+						}, 
+						{
+							"polys": 639,
+							"texid": 2
+						}, 
+						{
+							"polys": 644,
+							"texid": 3
+						}, 
+						{
+							"polys": 12,
+							"texid": 4
+						}
+					],
 					"name": "spacehgrunt_ref",
 					"polys": 2735,
 					"verts": 1390

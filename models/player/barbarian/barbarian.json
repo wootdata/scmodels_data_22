@@ -20,11 +20,23 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 570,
+							"texid": 0
+						}
+					],
 					"name": "arm",
 					"polys": 570,
 					"verts": 291
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 570,
+							"texid": 0
+						}
+					],
 					"name": "arm",
 					"polys": 570,
 					"verts": 291

@@ -25,6 +25,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 40,
+							"texid": 0
+						}, 
+						{
+							"polys": 118,
+							"texid": 1
+						}, 
+						{
+							"polys": 32,
+							"texid": 2
+						}, 
+						{
+							"polys": 209,
+							"texid": 3
+						}, 
+						{
+							"polys": 112,
+							"texid": 4
+						}, 
+						{
+							"polys": 148,
+							"texid": 5
+						}, 
+						{
+							"polys": 88,
+							"texid": 6
+						}, 
+						{
+							"polys": 118,
+							"texid": 7
+						}
+					],
 					"name": "template_gign",
 					"polys": 865,
 					"verts": 448

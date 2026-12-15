@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 541,
+							"texid": 0
+						}, 
+						{
+							"polys": 440,
+							"texid": 1
+						}, 
+						{
+							"polys": 266,
+							"texid": 2
+						}, 
+						{
+							"polys": 272,
+							"texid": 3
+						}
+					],
 					"name": "frosty",
 					"polys": 1519,
 					"verts": 803

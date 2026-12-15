@@ -25,6 +25,52 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 104,
+							"texid": 0
+						}, 
+						{
+							"polys": 562,
+							"texid": 1
+						}, 
+						{
+							"polys": 128,
+							"texid": 2
+						}, 
+						{
+							"polys": 321,
+							"texid": 3
+						}, 
+						{
+							"polys": 200,
+							"texid": 4
+						}, 
+						{
+							"polys": 349,
+							"texid": 5
+						}, 
+						{
+							"polys": 62,
+							"texid": 6
+						}, 
+						{
+							"polys": 216,
+							"texid": 7
+						}, 
+						{
+							"polys": 96,
+							"texid": 8
+						}, 
+						{
+							"polys": 207,
+							"texid": 9
+						}, 
+						{
+							"polys": 194,
+							"texid": 10
+						}
+					],
 					"name": "sabre_body_ref",
 					"polys": 2439,
 					"verts": 1375

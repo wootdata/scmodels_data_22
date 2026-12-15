@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 591,
+							"texid": 0
+						}, 
+						{
+							"polys": 80,
+							"texid": 1
+						}, 
+						{
+							"polys": 2197,
+							"texid": 2
+						}, 
+						{
+							"polys": 88,
+							"texid": 3
+						}
+					],
 					"name": "sniper_head",
 					"polys": 2956,
 					"verts": 1519
@@ -35,6 +53,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2155,
+							"texid": 0
+						}, 
+						{
+							"polys": 36,
+							"texid": 2
+						}
+					],
 					"name": "sniper_chest",
 					"polys": 2191,
 					"verts": 1127
@@ -45,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 582,
+							"texid": 0
+						}
+					],
 					"name": "sniper_leg",
 					"polys": 582,
 					"verts": 311

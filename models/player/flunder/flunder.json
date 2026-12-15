@@ -25,6 +25,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 240,
+							"texid": 0
+						}, 
+						{
+							"polys": 1188,
+							"texid": 1
+						}, 
+						{
+							"polys": 580,
+							"texid": 2
+						}, 
+						{
+							"polys": 520,
+							"texid": 3
+						}, 
+						{
+							"polys": 819,
+							"texid": 4
+						}, 
+						{
+							"polys": 117,
+							"texid": 5
+						}, 
+						{
+							"polys": 240,
+							"texid": 6
+						}
+					],
 					"name": "Gordon_High",
 					"polys": 3704,
 					"verts": 1783
@@ -35,6 +65,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 240,
+							"texid": 0
+						}, 
+						{
+							"polys": 1243,
+							"texid": 1
+						}, 
+						{
+							"polys": 458,
+							"texid": 2
+						}, 
+						{
+							"polys": 402,
+							"texid": 3
+						}, 
+						{
+							"polys": 715,
+							"texid": 4
+						}, 
+						{
+							"polys": 32,
+							"texid": 5
+						}, 
+						{
+							"polys": 240,
+							"texid": 6
+						}
+					],
 					"name": "Gordon_High1",
 					"polys": 3330,
 					"verts": 1597
@@ -45,6 +105,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 816,
+							"texid": 1
+						}, 
+						{
+							"polys": 407,
+							"texid": 2
+						}, 
+						{
+							"polys": 355,
+							"texid": 3
+						}, 
+						{
+							"polys": 712,
+							"texid": 4
+						}, 
+						{
+							"polys": 45,
+							"texid": 5
+						}
+					],
 					"name": "Gordon_High2",
 					"polys": 2335,
 					"verts": 1386

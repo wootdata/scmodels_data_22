@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 290,
+							"texid": 0
+						}, 
+						{
+							"polys": 669,
+							"texid": 1
+						}
+					],
 					"name": "picard",
 					"polys": 959,
 					"verts": 488

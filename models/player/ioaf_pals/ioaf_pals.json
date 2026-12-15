@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 152,
+							"texid": 0
+						}, 
+						{
+							"polys": 49,
+							"texid": 1
+						}, 
+						{
+							"polys": 264,
+							"texid": 2
+						}, 
+						{
+							"polys": 922,
+							"texid": 3
+						}
+					],
 					"name": "pals",
 					"polys": 1387,
 					"verts": 794
@@ -35,6 +53,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 54,
+							"texid": 4
+						}, 
+						{
+							"polys": 168,
+							"texid": 5
+						}, 
+						{
+							"polys": 140,
+							"texid": 6
+						}, 
+						{
+							"polys": 950,
+							"texid": 7
+						}, 
+						{
+							"polys": 80,
+							"texid": 8
+						}, 
+						{
+							"polys": 286,
+							"texid": 9
+						}, 
+						{
+							"polys": 64,
+							"texid": 10
+						}, 
+						{
+							"polys": 184,
+							"texid": 11
+						}
+					],
 					"name": "upper_short_uniform",
 					"polys": 1926,
 					"verts": 1056
@@ -45,6 +97,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 330,
+							"texid": 12
+						}, 
+						{
+							"polys": 260,
+							"texid": 13
+						}, 
+						{
+							"polys": 208,
+							"texid": 14
+						}, 
+						{
+							"polys": 320,
+							"texid": 15
+						}, 
+						{
+							"polys": 78,
+							"texid": 16
+						}, 
+						{
+							"polys": 1038,
+							"texid": 17
+						}, 
+						{
+							"polys": 304,
+							"texid": 18
+						}, 
+						{
+							"polys": 54,
+							"texid": 19
+						}
+					],
 					"name": "low_body_grenade_equip",
 					"polys": 2592,
 					"verts": 1510
@@ -55,6 +141,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 132,
+							"texid": 20
+						}
+					],
 					"name": "prop_machete",
 					"polys": 132,
 					"verts": 72
@@ -65,6 +157,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 80,
+							"texid": 21
+						}
+					],
 					"name": "badge_greenteam",
 					"polys": 80,
 					"verts": 42

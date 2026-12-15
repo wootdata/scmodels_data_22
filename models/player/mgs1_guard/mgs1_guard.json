@@ -25,6 +25,84 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 220,
+							"texid": 0
+						}, 
+						{
+							"polys": 160,
+							"texid": 1
+						}, 
+						{
+							"polys": 32,
+							"texid": 2
+						}, 
+						{
+							"polys": 32,
+							"texid": 3
+						}, 
+						{
+							"polys": 20,
+							"texid": 4
+						}, 
+						{
+							"polys": 32,
+							"texid": 5
+						}, 
+						{
+							"polys": 68,
+							"texid": 6
+						}, 
+						{
+							"polys": 100,
+							"texid": 7
+						}, 
+						{
+							"polys": 168,
+							"texid": 8
+						}, 
+						{
+							"polys": 158,
+							"texid": 9
+						}, 
+						{
+							"polys": 130,
+							"texid": 10
+						}, 
+						{
+							"polys": 124,
+							"texid": 11
+						}, 
+						{
+							"polys": 302,
+							"texid": 12
+						}, 
+						{
+							"polys": 28,
+							"texid": 13
+						}, 
+						{
+							"polys": 288,
+							"texid": 14
+						}, 
+						{
+							"polys": 9,
+							"texid": 15
+						}, 
+						{
+							"polys": 116,
+							"texid": 16
+						}, 
+						{
+							"polys": 80,
+							"texid": 17
+						}, 
+						{
+							"polys": 11,
+							"texid": 18
+						}
+					],
 					"name": "DGF_Snowguard",
 					"polys": 2078,
 					"verts": 1072
@@ -35,6 +113,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 160,
+							"texid": 1
+						}
+					],
 					"name": "DGF_Snowguard2",
 					"polys": 160,
 					"verts": 99

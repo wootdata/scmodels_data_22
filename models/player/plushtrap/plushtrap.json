@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2178,
+							"texid": 0
+						}
+					],
 					"name": "leg1",
 					"polys": 2178,
 					"verts": 1105
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3048,
+							"texid": 1
+						}
+					],
 					"name": "head",
 					"polys": 3048,
 					"verts": 1538
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2180,
+							"texid": 0
+						}
+					],
 					"name": "leg2",
 					"polys": 2180,
 					"verts": 1109
@@ -55,6 +73,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3302,
+							"texid": 2
+						}, 
+						{
+							"polys": 60,
+							"texid": 0
+						}
+					],
 					"name": "upper",
 					"polys": 3362,
 					"verts": 1932
@@ -65,6 +93,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1347,
+							"texid": 3
+						}
+					],
 					"name": "body",
 					"polys": 1347,
 					"verts": 687
@@ -75,6 +109,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 192,
+							"texid": 4
+						}, 
+						{
+							"polys": 288,
+							"texid": 5
+						}, 
+						{
+							"polys": 80,
+							"texid": 2
+						}, 
+						{
+							"polys": 1912,
+							"texid": 1
+						}, 
+						{
+							"polys": 384,
+							"texid": 3
+						}
+					],
 					"name": "ears",
 					"polys": 2856,
 					"verts": 1526
@@ -85,6 +141,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1800,
+							"texid": 4
+						}
+					],
 					"name": "dientes",
 					"polys": 1800,
 					"verts": 915

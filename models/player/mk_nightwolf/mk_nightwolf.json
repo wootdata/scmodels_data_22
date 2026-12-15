@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1996,
+							"texid": 0
+						}
+					],
 					"name": "MANOS",
 					"polys": 1996,
 					"verts": 1014
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2538,
+							"texid": 0
+						}
+					],
 					"name": "HEAD",
 					"polys": 2538,
 					"verts": 1326
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2709,
+							"texid": 0
+						}
+					],
 					"name": "BRAZOS",
 					"polys": 2709,
 					"verts": 1593
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3417,
+							"texid": 0
+						}
+					],
 					"name": "BASE",
 					"polys": 3417,
 					"verts": 1790
@@ -65,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3336,
+							"texid": 0
+						}
+					],
 					"name": "LOWER",
 					"polys": 3336,
 					"verts": 1766
@@ -75,6 +105,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 774,
+							"texid": 1
+						}, 
+						{
+							"polys": 396,
+							"texid": 0
+						}
+					],
 					"name": "HAIR",
 					"polys": 1170,
 					"verts": 665
@@ -85,6 +125,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1810,
+							"texid": 0
+						}
+					],
 					"name": "BOTAS",
 					"polys": 1810,
 					"verts": 982

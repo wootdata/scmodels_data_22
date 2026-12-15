@@ -20,11 +20,31 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 403,
+							"texid": 0
+						}, 
+						{
+							"polys": 274,
+							"texid": 1
+						}
+					],
 					"name": "cs",
 					"polys": 677,
 					"verts": 359
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 403,
+							"texid": 0
+						}, 
+						{
+							"polys": 274,
+							"texid": 1
+						}
+					],
 					"name": "cs",
 					"polys": 677,
 					"verts": 359

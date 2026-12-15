@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 740,
+							"texid": 0
+						}
+					],
 					"name": "gign",
 					"polys": 740,
 					"verts": 371
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 80,
+							"texid": 1
+						}
+					],
 					"name": "defuse",
 					"polys": 80,
 					"verts": 44

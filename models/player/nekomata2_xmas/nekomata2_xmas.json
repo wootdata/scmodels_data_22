@@ -25,6 +25,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 914,
+							"texid": 0
+						}, 
+						{
+							"polys": 284,
+							"texid": 1
+						}, 
+						{
+							"polys": 131,
+							"texid": 2
+						}, 
+						{
+							"polys": 520,
+							"texid": 3
+						}, 
+						{
+							"polys": 327,
+							"texid": 4
+						}, 
+						{
+							"polys": 661,
+							"texid": 5
+						}, 
+						{
+							"polys": 836,
+							"texid": 6
+						}
+					],
 					"name": "nekoxmas",
 					"polys": 3673,
 					"verts": 1743
@@ -35,6 +65,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 624,
+							"texid": 7
+						}, 
+						{
+							"polys": 309,
+							"texid": 8
+						}, 
+						{
+							"polys": 162,
+							"texid": 9
+						}, 
+						{
+							"polys": 131,
+							"texid": 2
+						}
+					],
 					"name": "nekoxmas2",
 					"polys": 1226,
 					"verts": 740

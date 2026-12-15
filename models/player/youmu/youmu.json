@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 843,
+							"texid": 0
+						}
+					],
 					"name": "body",
 					"polys": 843,
 					"verts": 519
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1059,
+							"texid": 0
+						}
+					],
 					"name": "amm",
 					"polys": 1059,
 					"verts": 552
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 722,
+							"texid": 1
+						}
+					],
 					"name": "face",
 					"polys": 722,
 					"verts": 389
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 734,
+							"texid": 0
+						}
+					],
 					"name": "leg",
 					"polys": 734,
 					"verts": 410
@@ -65,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1729,
+							"texid": 2
+						}
+					],
 					"name": "head",
 					"polys": 1729,
 					"verts": 979
@@ -75,6 +105,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 174,
+							"texid": 0
+						}
+					],
 					"name": "ribon",
 					"polys": 174,
 					"verts": 128
@@ -85,6 +121,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1127,
+							"texid": 3
+						}
+					],
 					"name": "sod",
 					"polys": 1127,
 					"verts": 641
@@ -95,6 +137,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 529,
+							"texid": 4
+						}
+					],
 					"name": "ghost",
 					"polys": 529,
 					"verts": 267

@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1550,
+							"texid": 0
+						}
+					],
 					"name": "NMS_HEAD",
 					"polys": 1550,
 					"verts": 793
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1678,
+							"texid": 0
+						}
+					],
 					"name": "NMS_HAIR",
 					"polys": 1678,
 					"verts": 916
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1524,
+							"texid": 0
+						}
+					],
 					"name": "NMS_LEGS",
 					"polys": 1524,
 					"verts": 770
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 950,
+							"texid": 0
+						}
+					],
 					"name": "NMS_LEGS2",
 					"polys": 950,
 					"verts": 486
@@ -65,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1126,
+							"texid": 0
+						}
+					],
 					"name": "NMS_BODY",
 					"polys": 1126,
 					"verts": 581
@@ -75,6 +105,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 120,
+							"texid": 0
+						}
+					],
 					"name": "NMS_EXTRA",
 					"polys": 120,
 					"verts": 74
@@ -85,6 +121,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1382,
+							"texid": 0
+						}
+					],
 					"name": "NMS_ARM1",
 					"polys": 1382,
 					"verts": 723
@@ -95,6 +137,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1012,
+							"texid": 0
+						}
+					],
 					"name": "NMS_ARM2",
 					"polys": 1012,
 					"verts": 532

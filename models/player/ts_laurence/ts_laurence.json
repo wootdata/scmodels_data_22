@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 690,
+							"texid": 0
+						}, 
+						{
+							"polys": 212,
+							"texid": 1
+						}
+					],
 					"name": "laurence_morfy",
 					"polys": 902,
 					"verts": 468

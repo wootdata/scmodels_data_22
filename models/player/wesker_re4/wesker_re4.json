@@ -20,6 +20,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 86,
+							"texid": 0
+						}, 
+						{
+							"polys": 2512,
+							"texid": 1
+						}, 
+						{
+							"polys": 818,
+							"texid": 2
+						}
+					],
 					"name": "Wesk1",
 					"polys": 3416,
 					"verts": 1743
@@ -30,6 +44,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 731,
+							"texid": 3
+						}, 
+						{
+							"polys": 1,
+							"texid": 4
+						}, 
+						{
+							"polys": 322,
+							"texid": 5
+						}
+					],
 					"name": "Wesk2",
 					"polys": 1054,
 					"verts": 616
@@ -40,6 +68,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 268,
+							"texid": 6
+						}, 
+						{
+							"polys": 594,
+							"texid": 7
+						}, 
+						{
+							"polys": 1184,
+							"texid": 8
+						}, 
+						{
+							"polys": 1288,
+							"texid": 4
+						}
+					],
 					"name": "Wesk3",
 					"polys": 3334,
 					"verts": 1773
@@ -50,6 +96,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1967,
+							"texid": 6
+						}
+					],
 					"name": "Wesk4",
 					"polys": 1967,
 					"verts": 1003

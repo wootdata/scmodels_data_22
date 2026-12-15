@@ -25,6 +25,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 726,
+							"texid": 0
+						}, 
+						{
+							"polys": 166,
+							"texid": 1
+						}, 
+						{
+							"polys": 176,
+							"texid": 2
+						}, 
+						{
+							"polys": 618,
+							"texid": 3
+						}, 
+						{
+							"polys": 36,
+							"texid": 4
+						}, 
+						{
+							"polys": 442,
+							"texid": 5
+						}, 
+						{
+							"polys": 156,
+							"texid": 6
+						}
+					],
 					"name": "zombie_sssturmbannhat",
 					"polys": 2320,
 					"verts": 1186

@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1638,
+							"texid": 0
+						}
+					],
 					"name": "body",
 					"polys": 1638,
 					"verts": 908
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 694,
+							"texid": 0
+						}
+					],
 					"name": "amy",
 					"polys": 694,
 					"verts": 358
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 564,
+							"texid": 0
+						}
+					],
 					"name": "leg",
 					"polys": 564,
 					"verts": 292
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1256,
+							"texid": 1
+						}
+					],
 					"name": "hear",
 					"polys": 1256,
 					"verts": 667
@@ -65,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 396,
+							"texid": 2
+						}
+					],
 					"name": "head",
 					"polys": 396,
 					"verts": 210

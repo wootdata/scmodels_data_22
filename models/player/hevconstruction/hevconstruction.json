@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2688,
+							"texid": 0
+						}, 
+						{
+							"polys": 32,
+							"texid": 1
+						}, 
+						{
+							"polys": 309,
+							"texid": 2
+						}, 
+						{
+							"polys": 220,
+							"texid": 3
+						}, 
+						{
+							"polys": 447,
+							"texid": 4
+						}
+					],
 					"name": "unm_barney_ref",
 					"polys": 3696,
 					"verts": 885
@@ -35,6 +57,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 896,
+							"texid": 0
+						}, 
+						{
+							"polys": 992,
+							"texid": 5
+						}, 
+						{
+							"polys": 639,
+							"texid": 6
+						}
+					],
 					"name": "hev",
 					"polys": 2527,
 					"verts": 1054

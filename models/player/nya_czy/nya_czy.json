@@ -15,6 +15,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3134,
+							"texid": 0
+						}
+					],
 					"name": "CT_Girl_spy",
 					"polys": 3134,
 					"verts": 1730
@@ -25,11 +31,18 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 80,
+							"texid": 1
+						}
+					],
 					"name": "defuse",
 					"polys": 80,
 					"verts": 44
@@ -40,11 +53,18 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 246,
+							"texid": 2
+						}
+					],
 					"name": "xmas_ChoiJiYoon_cap",
 					"polys": 246,
 					"verts": 130

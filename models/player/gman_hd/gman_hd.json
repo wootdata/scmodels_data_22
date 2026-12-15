@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3290,
+							"texid": 0
+						}, 
+						{
+							"polys": 243,
+							"texid": 1
+						}, 
+						{
+							"polys": 17,
+							"texid": 2
+						}, 
+						{
+							"polys": 234,
+							"texid": 3
+						}, 
+						{
+							"polys": 17,
+							"texid": 4
+						}, 
+						{
+							"polys": 100,
+							"texid": 5
+						}
+					],
 					"name": "gman_head",
 					"polys": 3901,
 					"verts": 2010
@@ -35,6 +61,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2562,
+							"texid": 6
+						}
+					],
 					"name": "gman_chest",
 					"polys": 2562,
 					"verts": 1293
@@ -45,6 +77,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 831,
+							"texid": 6
+						}
+					],
 					"name": "gman_leg",
 					"polys": 831,
 					"verts": 429

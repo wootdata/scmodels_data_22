@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 701,
+							"texid": 0
+						}, 
+						{
+							"polys": 512,
+							"texid": 1
+						}, 
+						{
+							"polys": 966,
+							"texid": 2
+						}, 
+						{
+							"polys": 244,
+							"texid": 3
+						}, 
+						{
+							"polys": 52,
+							"texid": 4
+						}
+					],
 					"name": "armor",
 					"polys": 2475,
 					"verts": 1300
@@ -35,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 324,
+							"texid": 1
+						}
+					],
 					"name": "dualtail",
 					"polys": 324,
 					"verts": 169

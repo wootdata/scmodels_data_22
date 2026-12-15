@@ -20,6 +20,44 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 126,
+							"texid": 0
+						}, 
+						{
+							"polys": 148,
+							"texid": 1
+						}, 
+						{
+							"polys": 502,
+							"texid": 2
+						}, 
+						{
+							"polys": 364,
+							"texid": 3
+						}, 
+						{
+							"polys": 320,
+							"texid": 4
+						}, 
+						{
+							"polys": 402,
+							"texid": 5
+						}, 
+						{
+							"polys": 82,
+							"texid": 6
+						}, 
+						{
+							"polys": 230,
+							"texid": 7
+						}, 
+						{
+							"polys": 210,
+							"texid": 8
+						}
+					],
 					"name": "USMC",
 					"polys": 2384,
 					"verts": 1322
@@ -30,6 +68,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 513,
+							"texid": 9
+						}, 
+						{
+							"polys": 20,
+							"texid": 10
+						}
+					],
 					"name": "M92f",
 					"polys": 533,
 					"verts": 335
@@ -40,6 +88,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 289,
+							"texid": 11
+						}, 
+						{
+							"polys": 138,
+							"texid": 12
+						}, 
+						{
+							"polys": 515,
+							"texid": 13
+						}
+					],
 					"name": "Equips",
 					"polys": 942,
 					"verts": 548

@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 947,
+							"texid": 0
+						}, 
+						{
+							"polys": 2860,
+							"texid": 1
+						}
+					],
 					"name": "wallace_head",
 					"polys": 3807,
 					"verts": 1997
@@ -35,6 +45,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3294,
+							"texid": 0
+						}
+					],
 					"name": "wallace_body",
 					"polys": 3294,
 					"verts": 1667

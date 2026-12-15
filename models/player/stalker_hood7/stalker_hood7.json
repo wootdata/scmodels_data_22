@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 924,
+							"texid": 0
+						}
+					],
 					"name": "references/STALKERs/STALKER_Hood/Hood_Legs",
 					"polys": 924,
 					"verts": 499
@@ -35,6 +41,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3134,
+							"texid": 0
+						}, 
+						{
+							"polys": 28,
+							"texid": 1
+						}
+					],
 					"name": "references/STALKERs/STALKER_Hood/Hood_Torso",
 					"polys": 3162,
 					"verts": 1619

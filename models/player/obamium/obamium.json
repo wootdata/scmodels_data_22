@@ -4,6 +4,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1,
+							"texid": 0
+						}, 
+						{
+							"polys": 1,
+							"texid": 1
+						}, 
+						{
+							"polys": 1,
+							"texid": 2
+						}, 
+						{
+							"polys": 1,
+							"texid": 3
+						}, 
+						{
+							"polys": 2,
+							"texid": 4
+						}
+					],
 					"name": "obamium",
 					"polys": 6,
 					"verts": 5

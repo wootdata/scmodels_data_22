@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 554,
+							"texid": 0
+						}, 
+						{
+							"polys": 716,
+							"texid": 1
+						}, 
+						{
+							"polys": 1276,
+							"texid": 2
+						}, 
+						{
+							"polys": 328,
+							"texid": 3
+						}
+					],
 					"name": "QUBELEY",
 					"polys": 2874,
 					"verts": 1629

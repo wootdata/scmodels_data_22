@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 569,
+							"texid": 0
+						}, 
+						{
+							"polys": 1839,
+							"texid": 1
+						}
+					],
 					"name": "ODST_REF1",
 					"polys": 2408,
 					"verts": 1425
@@ -35,6 +45,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 502,
+							"texid": 2
+						}, 
+						{
+							"polys": 407,
+							"texid": 3
+						}, 
+						{
+							"polys": 274,
+							"texid": 4
+						}
+					],
 					"name": "ODST_REF3",
 					"polys": 1183,
 					"verts": 656

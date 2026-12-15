@@ -25,6 +25,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 206,
+							"texid": 0
+						}, 
+						{
+							"polys": 16,
+							"texid": 1
+						}, 
+						{
+							"polys": 55,
+							"texid": 2
+						}, 
+						{
+							"polys": 118,
+							"texid": 3
+						}, 
+						{
+							"polys": 54,
+							"texid": 4
+						}, 
+						{
+							"polys": 147,
+							"texid": 5
+						}, 
+						{
+							"polys": 52,
+							"texid": 6
+						}
+					],
 					"name": "template_urban2",
 					"polys": 648,
 					"verts": 339
@@ -35,6 +65,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 48,
+							"texid": 7
+						}
+					],
 					"name": "template_urban2_pack",
 					"polys": 48,
 					"verts": 28

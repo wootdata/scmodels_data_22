@@ -25,6 +25,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 222,
+							"texid": 0
+						}, 
+						{
+							"polys": 439,
+							"texid": 1
+						}, 
+						{
+							"polys": 57,
+							"texid": 2
+						}, 
+						{
+							"polys": 232,
+							"texid": 3
+						}, 
+						{
+							"polys": 100,
+							"texid": 4
+						}, 
+						{
+							"polys": 802,
+							"texid": 5
+						}, 
+						{
+							"polys": 1658,
+							"texid": 6
+						}, 
+						{
+							"polys": 156,
+							"texid": 7
+						}
+					],
 					"name": "base",
 					"polys": 3666,
 					"verts": 1492
@@ -35,6 +69,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2612,
+							"texid": 8
+						}, 
+						{
+							"polys": 104,
+							"texid": 9
+						}
+					],
 					"name": "espadas",
 					"polys": 2716,
 					"verts": 1329
@@ -45,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2136,
+							"texid": 10
+						}
+					],
 					"name": "botas",
 					"polys": 2136,
 					"verts": 1072

@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1029,
+							"texid": 0
+						}, 
+						{
+							"polys": 44,
+							"texid": 1
+						}, 
+						{
+							"polys": 226,
+							"texid": 2
+						}, 
+						{
+							"polys": 194,
+							"texid": 3
+						}
+					],
 					"name": "IllyaHead",
 					"polys": 1493,
 					"verts": 756
@@ -35,6 +53,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1292,
+							"texid": 4
+						}, 
+						{
+							"polys": 1738,
+							"texid": 0
+						}
+					],
 					"name": "IllyaBody",
 					"polys": 3030,
 					"verts": 1815
@@ -45,6 +73,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 656,
+							"texid": 0
+						}, 
+						{
+							"polys": 494,
+							"texid": 4
+						}
+					],
 					"name": "IllyaSkirtNormalFlip",
 					"polys": 1150,
 					"verts": 710

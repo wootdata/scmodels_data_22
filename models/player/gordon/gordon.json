@@ -25,6 +25,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 850,
+							"texid": 0
+						}, 
+						{
+							"polys": 136,
+							"texid": 1
+						}, 
+						{
+							"polys": 488,
+							"texid": 2
+						}, 
+						{
+							"polys": 554,
+							"texid": 3
+						}, 
+						{
+							"polys": 324,
+							"texid": 4
+						}, 
+						{
+							"polys": 46,
+							"texid": 5
+						}, 
+						{
+							"polys": 329,
+							"texid": 6
+						}, 
+						{
+							"polys": 157,
+							"texid": 7
+						}
+					],
 					"name": "Shared/HEV_male_torso_ref",
 					"polys": 2884,
 					"verts": 1459
@@ -35,6 +69,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 12,
+							"texid": 8
+						}, 
+						{
+							"polys": 972,
+							"texid": 9
+						}
+					],
 					"name": "HEV_gordon_head_ref",
 					"polys": 984,
 					"verts": 537
@@ -45,6 +89,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 458,
+							"texid": 3
+						}, 
+						{
+							"polys": 802,
+							"texid": 5
+						}, 
+						{
+							"polys": 22,
+							"texid": 7
+						}
+					],
 					"name": "Shared/HEV_male_legs_ref",
 					"polys": 1282,
 					"verts": 652
@@ -55,6 +113,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 68,
+							"texid": 10
+						}
+					],
 					"name": "HEV_gordon_lenses_ref",
 					"polys": 68,
 					"verts": 38

@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1640,
+							"texid": 0
+						}
+					],
 					"name": "body",
 					"polys": 1640,
 					"verts": 819
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1074,
+							"texid": 1
+						}
+					],
 					"name": "Spine1",
 					"polys": 1074,
 					"verts": 557
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1078,
+							"texid": 1
+						}
+					],
 					"name": "Spine2",
 					"polys": 1078,
 					"verts": 561
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 814,
+							"texid": 1
+						}
+					],
 					"name": "Spine3",
 					"polys": 814,
 					"verts": 435
@@ -65,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 842,
+							"texid": 1
+						}
+					],
 					"name": "Spine4",
 					"polys": 842,
 					"verts": 450
@@ -75,6 +105,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3728,
+							"texid": 2
+						}
+					],
 					"name": "arm_L",
 					"polys": 3728,
 					"verts": 1873
@@ -85,6 +121,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3728,
+							"texid": 2
+						}
+					],
 					"name": "arm_R",
 					"polys": 3728,
 					"verts": 1873
@@ -95,6 +137,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 80,
+							"texid": 2
+						}, 
+						{
+							"polys": 90,
+							"texid": 3
+						}, 
+						{
+							"polys": 1688,
+							"texid": 1
+						}, 
+						{
+							"polys": 93,
+							"texid": 4
+						}
+					],
 					"name": "head",
 					"polys": 1951,
 					"verts": 1014
@@ -105,6 +165,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2496,
+							"texid": 1
+						}
+					],
 					"name": "horn_L",
 					"polys": 2496,
 					"verts": 1250
@@ -115,6 +181,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2496,
+							"texid": 1
+						}
+					],
 					"name": "horn_R",
 					"polys": 2496,
 					"verts": 1250
@@ -125,6 +197,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2256,
+							"texid": 2
+						}
+					],
 					"name": "foot_L",
 					"polys": 2256,
 					"verts": 1141
@@ -135,6 +213,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2256,
+							"texid": 2
+						}
+					],
 					"name": "foot_R",
 					"polys": 2256,
 					"verts": 1141
@@ -145,6 +229,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1202,
+							"texid": 2
+						}
+					],
 					"name": "tail",
 					"polys": 1202,
 					"verts": 622
@@ -155,6 +245,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2045,
+							"texid": 5
+						}
+					],
 					"name": "wings",
 					"polys": 2045,
 					"verts": 1039

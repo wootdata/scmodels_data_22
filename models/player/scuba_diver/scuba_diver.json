@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 695,
+							"texid": 0
+						}, 
+						{
+							"polys": 235,
+							"texid": 1
+						}
+					],
 					"name": "scuba",
 					"polys": 930,
 					"verts": 467

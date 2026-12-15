@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1285,
+							"texid": 0
+						}
+					],
 					"name": "ryder",
 					"polys": 1285,
 					"verts": 652
